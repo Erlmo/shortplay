@@ -9,7 +9,7 @@
 **App 会继续更新**，新版本照常发布在本仓库的 [Releases](../../releases) 页面，下载最新版即可。
 
 - 安卓、macOS：在 Releases 下载对应的安装包
-- iPhone：通过 TestFlight 安装和更新
+- iPhone：通过 TestFlight 安装和更新：https://testflight.apple.com/join/bZEAapYp
 
 本仓库的历史代码未授权任何形式的再分发或商用。
 
